@@ -1,0 +1,160 @@
+.add-recipe-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.form-header {
+  margin-bottom: 1.5rem;
+}
+
+.form-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  color: var(--text-muted);
+}
+
+.error-summary-card {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--danger);
+  background: var(--danger-glow);
+}
+
+.error-summary-card h4 {
+  color: var(--danger);
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.error-summary-card ul {
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.recipe-form {
+  padding: 2.5rem;
+  border-radius: var(--border-radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+  flex-grow: 1;
+}
+
+.add-row-btn {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.85rem;
+}
+
+.form-grid-two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.form-grid-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Dynamic Rows */
+.array-inputs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.array-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.row-number {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-light);
+  width: 20px;
+  text-align: center;
+}
+
+.remove-row-btn {
+  font-size: 1.1rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: var(--transition-fast);
+}
+
+.remove-row-btn:hover:not(:disabled) {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.remove-row-btn:disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+.instruction-step-textarea {
+  min-height: 80px;
+}
+
+/* Footer Actions */
+.form-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 2rem;
+}
+
+.cancel-btn, .submit-btn {
+  padding: 0.75rem 2rem;
+}
+
+@media (max-width: 768px) {
+  .recipe-form {
+    padding: 1.5rem;
+  }
+  .form-grid-two, .form-grid-three {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .form-footer-actions {
+    flex-direction: column;
+  }
+  .cancel-btn, .submit-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
